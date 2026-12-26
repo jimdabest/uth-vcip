@@ -1,0 +1,12 @@
+# Core Computer Vision & Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Notebook & Testing
+jupyterlab>=4.0.0
+ipykernel>=6.25.0
+pytest>=7.4.0
+nbformat>=5.9.0
+nbclient>=0.8.0
