@@ -55,6 +55,10 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
+## Hướng dẫn làm việc nhóm (Git, Branch, PR & Board)
+
+Xem hướng dẫn chi tiết từng bước (pull code, tạo nhánh, cài thư viện, chạy `pytest`, tạo PR chuẩn và cập nhật trạng thái Board) tại: [docs/WORKFLOW_GUIDE.md](docs/WORKFLOW_GUIDE.md).
+
 ## Thành viên nhóm
 
 1. Phạm Nguyễn
